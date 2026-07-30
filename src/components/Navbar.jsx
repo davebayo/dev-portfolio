@@ -2,6 +2,7 @@ import dayjs from "dayjs";
 
 import { navIcons, navLinks } from "#constants";
 import useWindowStore from "#store/window";
+import appleLogo from "../assets/images/logo.svg";
 
 const Navbar = () => {
   const { openWindow } = useWindowStore();
@@ -9,7 +10,7 @@ const Navbar = () => {
   return (
     <nav>
       <div>
-        <img src="/public/images/logo.svg" alt="Logo" />
+        <img src={appleLogo} alt="Logo" />
         <p className="font-bold">Davebayo's Portfolio</p>
 
         <ul>
